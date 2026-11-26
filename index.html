@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MR Mecânica Diesel | Vila Nova Carolina - São Paulo SP</title>
+  <meta name="description" content="MR Mecânica Diesel na Vila Nova Carolina, São Paulo - SP. Especialistas em motores diesel, utilitários, vans, picapes, injeção eletrônica diesel e manutenção preventiva. Nota 4,8 no Google." />
+  <style>
+    :root {
+      --amber: #f59e0b;
+      --amber-dark: #d97706;
+      --navy: #0f172a;
+      --slate: #1e293b;
+      --slate-border: #334155;
+      --text-muted: #94a3b8;
+      --whatsapp: #25d366;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: var(--navy); color: #f8fafc; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Topbar */
+    .topbar {
+      background: var(--amber);
+      color: #0f172a;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    /* Header */
+    header {
+      background: #090d16;
+      border-bottom: 2px solid var(--amber);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 900;
+      letter-spacing: 0.4px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo span {
+      background: var(--amber);
+      color: #0f172a;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .btn-header {
+      background: var(--whatsapp);
+      color: #090d16;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, rgba(15,23,42,0.97) 0%, rgba(217,119,6,0.22) 100%);
+      padding: 64px 24px;
+      border-bottom: 1px solid var(--slate-border);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge-google {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245,158,11,0.12);
+      border: 1px solid rgba(245,158,11,0.35);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: #fbbf24;
+    }
+    h1 {
+      font-size: 2.45rem;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      font-weight: 900;
+    }
+    h1 strong { color: var(--amber); }
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn-primary {
+      background: var(--whatsapp);
+      color: #090d16;
+      font-weight: 800;
+      padding: 15px 26px;
+      border-radius: 10px;
+      font-size: 1.02rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid #cbd5e1;
+      color: #f8fafc;
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+    .hero-card {
+      background: var(--slate);
+      border: 1px solid var(--slate-border);
+      border-top: 4px solid var(--amber);
+      border-radius: 14px;
+      padding: 26px;
+    }
+    .hero-card h3 { font-size: 1.2rem; margin-bottom: 14px; color: #fff; }
+    .hero-card ul { list-style: none; display: grid; gap: 11px; color: #e2e8f0; font-size: 0.96rem; }
+    .hero-card li::before { content: "✔ "; color: var(--amber); font-weight: bold; }
+
+    /* Sections */
+    section { padding: 60px 24px; max-width: 1120px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+    .section-title p { color: var(--text-muted); }
+
+    /* Services Grid */
+    .grid-services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--slate);
+      border: 1px solid var(--slate-border);
+      border-radius: 12px;
+      padding: 24px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--amber); }
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(245,158,11,0.16);
+      color: var(--amber);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      font-weight: bold;
+      margin-bottom: 14px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .card p { color: var(--text-muted); font-size: 0.95rem; }
+
+    /* Differentials */
+    .diff-box {
+      background: linear-gradient(90deg, var(--amber-dark), var(--amber));
+      color: #090d16;
+      border-radius: 16px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+    .diff-item h4 { font-size: 1.8rem; font-weight: 900; }
+    .diff-item p { font-size: 0.96rem; font-weight: 700; }
+
+    /* Location & Hours */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+      background: var(--slate);
+      border: 1px solid var(--slate-border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .location-info h3 { font-size: 1.5rem; margin-bottom: 14px; }
+    .location-info p { color: #cbd5e1; margin-bottom: 10px; font-size: 0.98rem; }
+    .hours-box {
+      background: rgba(15,23,42,0.65);
+      border-left: 3px solid var(--amber);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0 20px;
+    }
+    .hours-box strong { color: var(--amber); display: block; margin-bottom: 4px; }
+    .map-frame {
+      width: 100%;
+      height: 290px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: #070a12;
+      border-top: 1px solid #1e293b;
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Floating WhatsApp */
+    .float-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #090d16;
+      font-weight: 800;
+      padding: 14px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+      z-index: 200;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-inner, .location-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Vila Nova Carolina • Zona Norte - SP | Seg a Sex: 09h às 18h • Sáb: 09h às 14h | WhatsApp: (11) 91708-8770
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><span>MR</span> Mecânica Diesel</div>
+      <a class="btn-header" href="https://wa.me/5511917088770?text=Ol%C3%A1!%20Vi%20o%20site%20da%20MR%20Mec%C3%A2nica%20Diesel%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank">
+        WhatsApp Direto
+      </a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge-google">★★★★★ Nota 4,8 no Google • Especialistas em Linha Diesel</div>
+        <h1>Força, precisão e <strong>confiança</strong> para o seu veículo diesel</h1>
+        <p>
+          Na <strong>MR Mecânica Diesel</strong> cuidamos de utilitários, vans, picapes e veículos diesel com diagnóstico técnico preciso e agilidade para seu veículo não ficar parado.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://wa.me/5511917088770?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20na%20MR%20Mec%C3%A2nica%20Diesel." target="_blank">
+            Solicitar Orçamento no WhatsApp
+          </a>
+          <a class="btn-secondary" href="#servicos">Nossos Serviços</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Por que confiar na MR Mecânica Diesel?</h3>
+        <ul>
+          <li>Avaliação 4,8 estrelas pelos clientes no Google</li>
+          <li>Atendimento especializado em utilitários, vans e picapes</li>
+          <li>Diagnóstico eletrônico avançado para linha diesel</li>
+          <li>Manutenção preventiva para evitar paradas inesperadas</li>
+          <li>Orçamento claro direto pelo WhatsApp antes do serviço</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="section-title">
+      <h2>Especialidades Diesel</h2>
+      <p>Manutenção completa para veículos de trabalho, frotas e uso diário na Zona Norte</p>
+    </div>
+
+    <div class="grid-services">
+      <div class="card">
+        <div class="card-icon">⚙</div>
+        <h3>Motores Diesel</h3>
+        <p>Manutenção preventiva e corretiva completa em motores diesel leves e médios com foco em durabilidade e desempenho.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Injeção Eletrônica Diesel</h3>
+        <p>Diagnóstico computadorizado, leitura de falhas, análise de pressão e solução de perda de força ou excesso de fumaça.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🚐</div>
+        <h3>Vans, Utilitários e Picapes</h3>
+        <p>Atendimento dedicado para veículos de carga e trabalho (Sprinter, Master, Ducato, HR, Bongo, Hilux, S10, Ranger e outros).</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔧</div>
+        <h3>Suspensão, Freios e Transmissão</h3>
+        <p>Revisão reforçada de suspensão, sistema de freios, embreagem e componentes submetidos a carga pesada.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🛢</div>
+        <h3>Revisão Preventiva e Troca de Óleo</h3>
+        <p>Troca de óleo lubrificante, filtros de combustível, separador de água e revisão periódica para frotas e autônomos.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔋</div>
+        <h3>Sistema de Arrefecimento e Elétrica</h3>
+        <p>Checagem de radiador, bomba d'água, alternador, partida a frio e sensores essenciais do sistema diesel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="diff-box">
+      <div class="diff-item">
+        <h4>4,8 ★</h4>
+        <p>Nota média de avaliação no Google</p>
+      </div>
+      <div class="diff-item">
+        <h4>Foco Diesel</h4>
+        <p>Atendimento técnico especializado</p>
+      </div>
+      <div class="diff-item">
+        <h4>Zona Norte</h4>
+        <p>Fácil acesso na Vila Nova Carolina - SP</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="localizacao">
+    <div class="location-grid">
+      <div class="location-info">
+        <h3>Localização e Horários</h3>
+        <p><strong>MR Mecânica Diesel</strong></p>
+        <p>Vila Nova Carolina, São Paulo - SP • CEP 02263-050</p>
+        <p><strong>WhatsApp:</strong> (11) 91708-8770</p>
+
+        <div class="hours-box">
+          <strong>Horário de Funcionamento:</strong>
+          Segunda a Sexta: 09:00 às 18:00<br />
+          Sábado: 09:00 às 14:00
+        </div>
+
+        <a class="btn-primary" href="https://wa.me/5511917088770?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20MR%20Mec%C3%A2nica%20Diesel." target="_blank">
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+      <div>
+        <iframe
+          class="map-frame"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=MR+Mecanica+Diesel+02263-050+Sao+Paulo&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 MR Mecânica Diesel • Vila Nova Carolina, São Paulo - SP • Todos os direitos reservados.
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/5511917088770?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MR%20Mec%C3%A2nica%20Diesel%20e%20quero%20um%20or%C3%A7amento." target="_blank">
+    💬 Orçamento WhatsApp
+  </a>
+
+</body>
+</html>
